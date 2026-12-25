@@ -1561,10 +1561,10 @@
   },
   {
    "symbol": "BIRET",
-   "close": 316.72,
-   "last_date": "2026-12-23",
+   "close": 317.48,
+   "last_date": "2026-12-24",
    "next_level": 311.71,
-   "dist_pct": 1.58,
+   "dist_pct": 1.82,
    "levels_below": [
     311.71,
     300.0,
@@ -2557,10 +2557,10 @@
   },
   {
    "symbol": "EMBASSY",
-   "close": 427.95,
-   "last_date": "2026-12-23",
+   "close": 426.69,
+   "last_date": "2026-12-24",
    "next_level": 414.56,
-   "dist_pct": 3.13,
+   "dist_pct": 2.84,
    "levels_below": [
     414.56,
     407.0,
